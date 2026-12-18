@@ -1,6 +1,6 @@
 # OEWN
 
-## OEWN 2026-1 
+## OEWN 2026-2 
 
 ### data
 
@@ -11,21 +11,47 @@
 
 ### assets
 #### WNDB
-* oewn-compat-2026-wndb.dict.tar.gz
-* oewn-compat-2026-wndb-wndb.zip
-* oewn-2026-wndb.dict.tar.gz
-* oewn-2026-wndb.zip
-* oewn-compat-plus-2026-wndb.dict.tar.gz
-* oewn-compat-plus-2026-wndb-wndb.zip
-* oewn-plus-2026-wndb.dict.tar.gz
-* oewn-plus-2026-wndb.zip
+* oewn-base-2026-compat.dict.tar.gz
+* oewn-base-2026-compat.zip
+* oewn-base-2026-compat_bare.dict.tar.gz
+* oewn-base-2026-compat_bare.zip
+* oewn-base-2026.dict.tar.gz
+* oewn-base-2026.zip
+* oewn-base-2026_bare.dict.tar.gz
+* oewn-base-2026_bare.zip
+* oewn-plus-2026-compat.dict.tar.gz
+* oewn-plus-2026-compat.zip
+* oewn-plus-2026-compat_bare.dict.tar.gz
+* oewn-plus-2026-compat_bare.zip
+* oewn-plus-2026.dict.tar.gz
+* oewn-plus-2026.zip
+* oewn-plus-2026_bare.dict.tar.gz
+* oewn-plus-2026_bare.zip
 #### SQL
-* oewn-2026-mysql-3.0.1.zip
-* oewn-2026-sqlite-3.0.1.sqlite.zip
-* oewn-2026-sqlite-3.0.1.zip
-* oewn-plus-2026-mysql-3.0.1.zip
-* oewn-plus-2026-sqlite-3.0.1.sqlite.zip
-* oewn-plus-2026-sqlite-3.0.1.zip
+* oewn-base-2026-mysql-3.1.0.zip
+* oewn-base-2026-sqlite-3.1.0
+* oewn-base-2026-sqlite-3.1.0.sqlite
+* oewn-base-2026-sqlite-3.1.0.sqlite.zip
+* oewn-base-2026-sqlite-3.1.0.zip
+* oewn-plus-2026-mysql-3.1.0.zip
+* oewn-plus-2026-sqlite-3.1.0
+* oewn-plus-2026-sqlite-3.1.0.sqlite
+* oewn-plus-2026-sqlite-3.1.0.sqlite.zip
+* oewn-plus-2026-sqlite-3.1.0.zip
+* wn-31-mysql-3.1.0.zip
+* wn-31-sqlite-3.1.0
+* wn-31-sqlite-3.1.0.sqlite
+* wn-31-sqlite-3.1.0.sqlite.zip
 #### JSON
-* oewn-2026.json.zip
-* oewn-plus-2026.json.zip
+* oewn-base-2026-data.json.zip
+* oewn-base-2026-model.json.zip
+* oewn-base-2026-oewn.json.zip
+* oewn-plus-2026-data.json.zip
+* oewn-plus-2026-model.json.zip
+* oewn-plus-2026-oewn.json.zip
+* wn-31-data.json.zip
+* wn-31-model.json.zip
+* wn-31-oewn.json.zip
+#### YAML
+* oewn-base-2026.yaml.zip
+* oewn-plus-2026.yaml.zip
